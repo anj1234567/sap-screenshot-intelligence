@@ -1,0 +1,7 @@
+opencv-python-headless
+numpy
+pillow>=10.1
+pytesseract
+jsonschema
+anthropic
+pytest
