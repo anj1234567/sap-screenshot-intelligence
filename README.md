@@ -1,3 +1,9 @@
+## Submission status
+- Done: local redaction, OCR + rules baseline, JSON for all 15 samples, report, demo GIF.
+- Not run: vision LLM and OCR + vision LLM (code included, tested with a mock model only), so their comparison is missing.
+- The 81% score is for the baseline only, against AI-drafted references not yet manually verified.
+- Prepared with AI assistance.
+  
 # SAP Screenshot Intelligence (prototype)
 
 screenshot -> local redaction (pixels blacked out) -> extraction -> schema-validated JSON -> chat context
